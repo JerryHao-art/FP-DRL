@@ -10,6 +10,7 @@ FP-DRL models the policy using flow matching, which offers both computational ef
 
 ![Experimental results on MuJoCo benchmarks](./assets/results.png)
 
+[//]: # (<iframe src="assets/FP-DRL-Results.pdf" width="100%" height="600px"></iframe>)
 ### Key Features
 
 - **Transformer Flow Actor**: Velocity network reparameterized as a Transformer decoder with cross-attention, supporting exact log-probability computation via `jax.linearize`.
@@ -35,7 +36,7 @@ All algorithms are located in the `algorithms/` directory. Run the corresponding
 #### FP-DRL (Ours)
 ``` bash
 cd algorithms
-python FP-DRL.py --env_id Humanoid-v4 --seed 3407
+python FP-DRL.py --env_id Humanoid-v4 --seed 12345
 ```
 
 #### Baselines
